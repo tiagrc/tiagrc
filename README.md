@@ -5,5 +5,3 @@
 Olá! :)
 
 Sou Tiago, Analista de Sistemas Júnior com atuação em desenvolvimento e sustentação do sistema ERP Protheus. No dia a dia, trabalho com ADVPL e Oracle SQL Developer, realizando integrações, consultas, análises e suporte às demandas do sistema.
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=tiagrc&show_icons=true&theme=radical)
